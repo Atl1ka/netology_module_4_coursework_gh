@@ -1,0 +1,58 @@
+/* Основной контейнер приложения */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+
+/* Заголовки */
+
+h1 {
+    font-weight: 700;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+
+/* Кнопки */
+
+.stButton > button {
+    border-radius: 10px;
+    min-height: 45px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+
+/* Поля ввода */
+
+.stTextInput input {
+    border-radius: 8px;
+}
+
+
+/* Вкладки */
+
+.stTabs [data-baseweb="tab"] {
+    font-weight: 600;
+    padding: 12px 18px;
+}
+
+
+/* Метрики */
+
+[data-testid="stMetric"] {
+    background-color: rgba(128, 128, 128, 0.08);
+    padding: 18px;
+    border-radius: 12px;
+}
+
+
+/* Боковая панель */
+
+[data-testid="stSidebar"] {
+    min-width: 260px;
+}
