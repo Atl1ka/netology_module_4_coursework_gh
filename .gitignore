@@ -1,7 +1,74 @@
-# user files
+# ==========================================
+# EnglishCard — Git Ignore Configuration
+# ==========================================
 
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing and code analysis
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 test_backend.py
-documentation/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and code editors
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Logs
+logs/
+*.log
+
+# Local database backups
+backups/
+*.dump
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+
+
+# ==========================================
+# System default Git Ignore Configuration
+# ==========================================
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

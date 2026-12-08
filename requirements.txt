@@ -1,4 +1,11 @@
-psycopg2-binary
-python-dotenv
-pandas
-streamlit
+# Frontend
+streamlit>=1.40.0
+
+# PostgreSQL
+psycopg2-binary>=2.9.9
+
+# Environment configuration
+python-dotenv>=1.0.1
+
+# Data processing
+pandas>=2.2.0
